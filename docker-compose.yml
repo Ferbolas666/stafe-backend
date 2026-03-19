@@ -1,0 +1,12 @@
+services:
+    stafe-backend-api:
+        image: apiversatil.com.br/stafe-backend-api:2026-02-23_01
+        restart: unless-stopped
+        ports:
+            - "8080:3000"
+        env_file:
+            - .env
+        environment:
+            - GIN_MODE=release
+            - TZ=America/Campo_Grande
+            - APP_TZ=America/Campo_Grande
